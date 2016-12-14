@@ -1,7 +1,7 @@
 
 1) File an issue on this repo as "YYYY-MM-DD Community Team Meeting"
 
-2) Add the line "Meeting at 4pm UTC on #rust-community on irc.mozilla.org. Last time's agenda." to the start, making the second sentence a link to last time's agenda
+2) Add the line "Meeting at 5pm UTC on #rust-community on irc.mozilla.org. Last time's agenda." to the start, making the second sentence a link to last time's agenda
 
 3) Add any business to discuss. 
 
