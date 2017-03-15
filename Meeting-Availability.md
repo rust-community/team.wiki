@@ -17,6 +17,7 @@ For reference, US Daylight Savings Time is from the second Sunday in March to th
 
 * Second Sunday in March to first Sunday in November: 00:00 - 06:00 & 15:00 - 24:00
 * Rest of year: 00:00 - 05:00 & 14:00 - 24:00
+* In Pacific (UTC-7 or UTC-8), this is 4-or-5pm through 11pm Tuesday and 8am through 4-or-5pm Wednesday
 
 ## erickt                                                                       
 ## johannhof                                                                    
