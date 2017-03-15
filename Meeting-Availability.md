@@ -11,7 +11,7 @@ For reference, US Daylight Savings Time is from the second Sunday in March to th
 ## carols10cents
 
 * Second Sunday in March to first Sunday in November: 00:00 - 03:00 & 12:00 - 24:00
-* Rest of year: 00:00 - 04:00 & 11:00 - 24:00
+* Rest of year: 00:00 - 02:00 & 11:00 - 24:00
 
 ## edunham
 
