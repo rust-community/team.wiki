@@ -6,6 +6,10 @@ For reference, US Daylight Savings Time is from the second Sunday in March to th
 
 ## badboy
 ## booyaa
+
+* (BST) March 27th to October 29th: 06:00 - 20:00
+* Rest of year: 07:00 - 21:00
+
 ## brson
 ## bstrie
 ## carols10cents
