@@ -22,6 +22,8 @@ For reference, US Daylight Savings Time is from the second Sunday in March to th
 ## erickt                                                                       
 ## johannhof                                                                    
 ## jntrnr                                                              
-## manishearth                                                                  
+## manishearth    
+* Second Sunday in March to first Sunday in November: 00:00 - 06:00 & 15:00 - 24:00
+* Rest of year: 00:00 - 05:00 & 14:00 - 24:00                                                              
 ## skade                                                                        
 ## steveklabnik  
