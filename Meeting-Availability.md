@@ -11,6 +11,10 @@ For reference, US Daylight Savings Time is from the second Sunday in March to th
 * Rest of year: 07:00 - 21:00
 
 ## brson
+
+* (PDT) March - Nov: 16:00 - 1:00
+* (PST) Nov - March: 17:00 - 2:00
+
 ## bstrie
 ## carols10cents
 
