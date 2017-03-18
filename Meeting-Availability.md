@@ -42,4 +42,8 @@ For reference, US Daylight Savings Time is from the second Sunday in March to th
 * Second Sunday in March to first Sunday in November: 00:00 - 06:00 & 15:00 - 24:00
 * Rest of year: 00:00 - 05:00 & 14:00 - 24:00
 ## skade
+
+5pm to 11pm UTC, I can freely manage shifting back and forth by an hour.
+Please note that regularly, I have training on wednesdays, which might change due to work circumstances. So, if things don't work out for that reason, don't bother.
+
 ## steveklabnik
