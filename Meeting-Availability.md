@@ -5,6 +5,9 @@ Under your name, please note the times on a Wednesday in UTC that you find conve
 For reference, US Daylight Savings Time is from the second Sunday in March to the first Sunday in November.
 
 ## badboy
+
+* 5pm to 11pm UTC
+
 ## booyaa
 
 * (BST) March 27th to October 29th: 06:00 - 20:00
