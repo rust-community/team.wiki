@@ -36,6 +36,9 @@ For reference, US Daylight Savings Time is from the second Sunday in March to th
 * Rest of year: 00:00 - 02:00 & 11:00 - 24:00
 
 ## johannhof
+
+* 10am - 5pm UTC (There's usually Rust Meetup on Wednesday evenings for me)
+
 ## jntrnr
 
 * Last Sunday in September until the first Sunday in April (yay Southern Hemisphere):  19:00 - 24:00
