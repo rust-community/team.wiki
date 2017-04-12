@@ -1,6 +1,6 @@
 We meet on Wednesdays. Sometimes things happen, such as DST, which cause us to scramble to find a new time which works for everyone. We could decide whether to reschedule automatically, instead of pinging everyone, if we recorded everyone's usual availability.
 
-Under your name, please note the times on a Wednesday in UTC that you find convenient for an IRC meeting. Please note the parts of the year during which this availability applies, if it changes.
+Under your name, please note the times on a [Wednesday in UTC](http://everytimezone.com/#2016-8-3,1740,cn3) that you find convenient for an IRC meeting. Please note the parts of the year during which this availability applies, if it changes.
 
 For reference, US Daylight Savings Time is from the second Sunday in March to the first Sunday in November.
 
